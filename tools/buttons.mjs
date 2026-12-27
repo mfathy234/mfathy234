@@ -55,6 +55,7 @@ const buttons = {
   email: (t) => action({ label: 'Email me', glyphName: 'mail', primary: false }, t),
   mirsad: (t) => project({ name: 'Mirsad', tagline: 'AI data assistant', img: icon('mirsad') }, t),
   dawsha: (t) => project({ name: 'Dawsha', tagline: 'AI agents, one window', img: icon('dawsha') }, t),
+  lamma: (t) => project({ name: 'Lamma', tagline: 'Chats and mail, one window', img: icon('lamma') }, t),
   nadfny: (t) => project({ name: 'Nadfny', tagline: 'Disk cleaner for devs', img: icon('nadfny') }, t),
   deviceshell: (t) => project({ name: 'DeviceShell', tagline: 'Lighter Windows shell', img: icon('deviceshell') }, t),
 };

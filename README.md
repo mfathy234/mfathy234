@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://assistant-console.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/mirsad-light.svg"><img src="assets/buttons/mirsad-dark.svg" alt="Mirsad: AI data assistant"></picture></a>&nbsp;
   <a href="https://dawsha.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/dawsha-light.svg"><img src="assets/buttons/dawsha-dark.svg" alt="Dawsha: AI agents, one window"></picture></a>&nbsp;
+  <a href="https://lamma-desktop.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/lamma-light.svg"><img src="assets/buttons/lamma-dark.svg" alt="Lamma: chats and mail, one window"></picture></a>&nbsp;
   <a href="https://nadfny.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/nadfny-light.svg"><img src="assets/buttons/nadfny-dark.svg" alt="Nadfny: disk cleaner for developers"></picture></a>&nbsp;
   <a href="https://github.com/mfathy234/device-shell-releases"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/deviceshell-light.svg"><img src="assets/buttons/deviceshell-dark.svg" alt="DeviceShell: a lighter Windows shell"></picture></a>
 </p>
@@ -105,6 +106,14 @@ work I build tools I want to use myself, and ship them.
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://lamma-desktop.pages.dev"><img src="assets/lamma.png" alt="Lamma: all your chats and mail, one calm window"></a>
+      <h3><img src="assets/icons/lamma.png" width="30" height="30" align="center" alt="">&nbsp; <a href="https://github.com/mfathy234/lamma">Lamma · لمّة</a></h3>
+      WhatsApp, Messenger, Instagram, Telegram, Teams, Gmail, Outlook and more in one Windows window, with a Home that
+      shows who needs you, fourteen themes, an app lock and a full Arabic interface. No account and no server.<br><br>
+      <sub>Rust · Tauri 2 · WebView2 · React · TypeScript</sub><br>
+      <sub><a href="https://lamma-desktop.pages.dev">Website</a> · <a href="https://github.com/mfathy234/lamma">Source</a> · <a href="https://github.com/mfathy234/lamma/releases/latest">Download</a></sub>
+    </td>
     <td width="50%" valign="top">
       <h3>More on GitHub</h3>
       <ul>
